@@ -10,3 +10,20 @@ within 3% of the diffraction limit of the lens. The exception is the tangential 
 incidence. All field points meet the criterion MTF ≥ 0.5 at 111 lp/mm. A 5 mm shift of the
 camera changes the MTF by less than 0.03. The actual camera zone of the windshield and
 an experimental validation remain pending
+
+
+## Intellectual Property and License
+
+Copyright © 2026 [Copyright holders].
+All rights reserved.
+
+This project was developed in collaboration with Vitro.
+
+Public availability of this repository does not imply
+permission to use, modify, reproduce, distribute, or
+commercialize its contents.
+
+This project is not open-source software.
+
+For authorized use, please refer to the LICENSE file
+and the applicable intellectual property agreements.
